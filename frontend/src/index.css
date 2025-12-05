@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+.scrollbar-hide-hover::-webkit-scrollbar {
+  width: 6px;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+.scrollbar-hide-hover:hover::-webkit-scrollbar {
+  opacity: 1;
+}
+.scrollbar-hide-hover::-webkit-scrollbar-thumb {
+  background-color: #9ca3af; /* Tailwind gray-400 */
+  border-radius: 9999px;
+}
+.scrollbar-hide-hover::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Firefox */
+.scrollbar-hide-hover {
+  scrollbar-width: thin;
+  scrollbar-color: #9ca3af transparent;
+}
